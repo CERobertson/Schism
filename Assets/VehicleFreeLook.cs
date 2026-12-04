@@ -23,8 +23,6 @@ public class VehicleFreeLook : ImplementsActionMap<VehicleFreeLookActions>, IVeh
             progress += Time.deltaTime;
         }
     }
-    float maximum = 180.0f;
-    float minumum = -180.0f;
     public void OnLookX(InputAction.CallbackContext context) => context.FastPress(v => Rotate(v * SensitivityX, Vector3.right));
     void Rotate(float value, Vector3 axis) {
         //transform.rotation = transform.e
